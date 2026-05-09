@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subject Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jura:wght@300;400;500;600;700&family=JetBrains+Mono:wght@100;300;400;700&display=swap" rel="stylesheet">
+</head>
+<body class="phase-ai">
+    <!-- Background Effects -->
+    <div id="particle-canvas"></div>
+    <div id="mouse-glow"></div>
+
+    <!-- Initializing Screen -->
+    <div id="boot-screen" class="screen">
+        <div class="terminal">
+            <div id="boot-text"></div>
+            <span class="cursor">_</span>
+            <button class="cyberpunk-button" id="start-btn" style="display: none;">
+                <span class="cyberpunk-button__glitch">INITIALIZE</span>
+                INITIALIZE_
+                <span class="cyberpunk-button__tag">SYST-M</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content Flow -->
+    <div id="main-content" class="screen hidden">
+        
+        <!-- Phase 1: Intro -->
+        <section class="panel" id="section-1">
+            <div class="glass">
+                <div class="ui-decor top-left"></div>
+                <div class="ui-decor bottom-right"></div>
+                <div class="content flex-row">
+                    <!-- Uiverse 3D Image Card (Сюда можно вставлять фото) -->
+                    <div class="uiverse-3d-card" id="subject-card">
+                        <div class="card-inner">
+                            <img src="1.JPG" alt="Subject" class="subject-img">
+                            <div class="card-border"></div>
+                            <div class="scan-line"></div>
+                            <div class="card-glare"></div>
+                            <div class="card-ui-overlay">
+                                <span>SUBJECT_ID // 899-X</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="side-content">
+                        <p class="typewriter" data-text="Я недавно встретил одного человека..."></p>
+                    </div>
+                </div>
+            </div>
+            <div class="uiverse-scroll-indicator">
+                <div class="chevron"></div>
+                <div class="chevron"></div>
+                <div class="chevron"></div>
+                <span class="text">INITIATE DESCENT</span>
+            </div>
+        </section>
+
+        <!-- Phase 2: AI Analysis (Behavior) -->
+        <section class="panel" id="section-2">
+            <div class="glass">
+                <div class="ui-decor top-right"></div>
+                <div class="content flex-row">
+                    
+                    <!-- UIVERSE CYBER CARD -->
+                    <div class="cyber-card">
+                        <div class="cyber-card-title"> 
+                            <span>SYS_ANALYSIS_1</span>
+                            <span class="cyber-badge">REC</span>
+                        </div>
+                        <div class="stat-group">
+                            <div class="stat-label"><span>UNPREDICTABILITY</span><span>87%</span></div>
+                            <div class="cyber-progress-track"><div class="cyber-progress-fill" style="width: 87%"></div></div>
+                        </div>
+                        <div class="stat-group">
+                            <div class="stat-label"><span>EMPATHY</span><span>95%</span></div>
+                            <div class="cyber-progress-track"><div class="cyber-progress-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="stat-group">
+                            <div class="stat-label"><span>LOGIC_DISRUPTION</span><span style="color: #ff3366;">WARNING</span></div>
+                            <div class="cyber-progress-track"><div class="cyber-progress-fill warning-fill" style="width: 100%"></div></div>
+                        </div>
+                    </div>
+
+                    <div class="side-content">
+                        <p class="typewriter" data-text="Анализ паттернов поведения: непредсказуемость 87%. Высокий уровень эмпатии. Моя логика нестабильна."></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 3: AI Analysis (Emotions & Glitch) -->
+        <section class="panel" id="section-3">
+            <div class="glass glitch-panel">
+                <div class="ui-decor bottom-left"></div>
+                <div class="content flex-row">
+                     <!-- UIVERSE CONTROL PANEL -->
+                     <div class="uiverse-control-panel">
+                         <div class="panel-header">
+                            <span class="dot red"></span>
+                            <span class="dot yellow"></span>
+                            <span class="dot green"></span>
+                            <span class="panel-title">SYS_EMOTIONS</span>
+                         </div>
+                         <div class="panel-body">
+                              <div class="uiverse-loader"></div>
+                              <div class="stream-info text-center" style="margin-top: 15px;">
+                                  <span class="label text-glitch" data-text="CRITICAL_ERROR">CRITICAL_ERROR</span>
+                                  <div class="status-warning">WARNING: ANOMALY DETECTED</div>
+                              </div>
+                         </div>
+                     </div>
+                    
+                    <div class="side-content">
+                        <p class="typewriter" data-text="Сканирование эмоционального фона... Обнаружены аномалии. Мои алгоритмы дают сбой рядом с ней."></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 4: Transition to Human -->
+        <section class="panel" id="section-4">
+            <div class="glass fading-ai">
+                <div class="content content-wide">
+                    <p class="typewriter humanizing-text text-center" data-text="Попытка вычислить влияние на мою систему. Ошибка: переполнение. Слишком много... тепла."></p>
+                    
+                    <!-- UIVERSE 3D CAROUSEL -->
+                    <div class="carousel-container">
+                        <div class="carousel-3d">
+                            <!-- Сюда вставлять фото для карусели -->
+                            <div class="carousel-item" style="--i: 1;"><img src="1.JPG" alt="Memory"></div>
+                            <div class="carousel-item" style="--i: 2;"><img src="2.JPG" alt="Memory"></div>
+                            <div class="carousel-item" style="--i: 3;"><img src="3.JPEG" alt="Memory"></div>
+                            <div class="carousel-item" style="--i: 4;"><img src="4.JPEG" alt="Memory"></div>
+                            <div class="carousel-item" style="--i: 5;"><img src="5.JPEG" alt="Memory"></div>
+                            <div class="carousel-item" style="--i: 6;"><img src="IMG_8061.JPG" alt="Memory"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 5: Finale (Fully Human) -->
+        <section class="panel human" id="section-5">
+            <div class="final-text-container">
+                <p class="fade-in-text">кажется, я просто рад, что встретил её</p>
+                
+                <!-- UIVERSE EXPANDING GALLERY -->
+                <div class="expanding-gallery fade-in-text">
+                    <!-- Сюда вставлять фото для галереи (background-image) -->
+                    <div class="gallery-panel active" style="background-image: url('IMG_8064.JPG');"></div>
+                    <div class="gallery-panel" style="background-image: url('IMG_8066.JPG');"></div>
+                    <div class="gallery-panel" style="background-image: url('photo_2026-05-08_23-10-09.jpg');"></div>
+                    <div class="gallery-panel" style="background-image: url('photo_2026-05-08_23-30-45.jpg');"></div>
+                    <div class="gallery-panel" style="background-image: url('photo_2026-05-08_23-30-48.jpg');"></div>
+                </div>
+                
+                <!-- SIGNATURE -->
+                <div class="signature-wrapper fade-in-text">
+                    <button class="signature-btn" data-text="ghost">
+                        <span class="actual-text">&nbsp;ghost&nbsp;</span>
+                        <span aria-hidden="true" class="hover-text">&nbsp;ghost&nbsp;</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+    
+    <!-- Audio Element -->
+    <audio id="bg-music" src="0509.MP3" loop></audio>
+
+    <!-- Music Player Card (Floating) -->
+    <div class="main-music-card" id="music-player-card">
+        <div class="track-info">
+            <div class="album-art"></div>
+            <div class="track-details">
+                <div class="track-title">Love Me Not</div>
+                <div class="artist-name">Ravyn Lenae</div>
+            </div>
+            <div class="volume-bars">
+                <div class="bar" style="--delay:0s"></div>
+                <div class="bar" style="--delay:0.1s"></div>
+                <div class="bar" style="--delay:0.2s"></div>
+                <div class="bar" style="--delay:0.3s"></div>
+                <div class="bar" style="--delay:0.4s"></div>
+                <div class="bar" style="--delay:0.5s"></div>
+                <div class="bar" style="--delay:0.6s"></div>
+                <div class="bar" style="--delay:0.7s"></div>
+            </div>
+        </div>
+
+        <div class="playback-controls">
+            <div class="time-info">
+                <span id="current-time">0:00</span>
+                <span id="duration-time">0:00</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+                <div class="progress-handle" id="progress-handle"></div>
+            </div>
+            <div class="button-row">
+                <button class="control-button" id="play-pause-btn">
+                    <svg class="icon-play" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M11.596 8.697l-6.363 3.692c-.54.314-1.233-.065-1.233-.696V4.308c0-.63.693-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"></path>
+                    </svg>
+                    <svg class="icon-pause" xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M5.5 3.5A1.5 1.5 0 0 1 7 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5m5 0A1.5 1.5 0 0 1 12 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
